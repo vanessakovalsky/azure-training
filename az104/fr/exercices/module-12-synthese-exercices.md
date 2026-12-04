@@ -2,7 +2,7 @@
 
 Fil rouge : **fin de la migration d'Arvéo**. Le cabinet d'audit mandaté par la DSI arrive lundi. Sept demandes à traiter dans l'environnement `st<NN>`, avec une preuve pour chacune.
 
-Usage : cas de révision en autonomie, après la formation. Solution complète dans `corrections/module-12-synthese-corrections.md`. Chaque demande mobilise un ou plusieurs modules ; la colonne « Modules » indique où relire.
+Usage : cas de révision en autonomie, après la formation. Correction remise par le formateur. Chaque demande mobilise un ou plusieurs modules ; la colonne « Modules » indique où relire.
 
 **Durée indicative** : 45 min · **Prérequis** : état de fin de formation (modules 6, 7, 9 et 10), ou rattrapages correspondants · **Niveau** : ⭐⭐
 

@@ -2,7 +2,7 @@
 
 Common thread: **end of the Arvéo migration**. The audit firm hired by the IT department arrives on Monday. Seven requests to handle in the `st<NN>` environment, with one proof each.
 
-Use: self-paced revision case, after the training. Full solution in `solutions/module-12-synthesis-solutions.md`. Each request uses one or more modules; the "Modules" column shows where to read again.
+Use: self-paced revision case, after the training. Solution provided by the trainer. Each request uses one or more modules; the "Modules" column shows where to read again.
 
 **Indicative duration** : 45 min · **Prerequisites** : end-of-training state (modules 6, 7, 9 and 10), or the matching catch-ups · **Level** : ⭐⭐
 
